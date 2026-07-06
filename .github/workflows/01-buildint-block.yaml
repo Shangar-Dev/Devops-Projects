@@ -1,0 +1,17 @@
+---
+name: building-blocking
+on: push
+jobs:
+    echo-hellow:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Say Hellow
+              run: echo "Hellow"
+    echo-goodbey:
+        runs-on: ubuntu-latest
+        steps:
+            - name: say good bye
+              run: | 
+                exit 1
+                echo "good bye"
+
